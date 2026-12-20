@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+.runvenv/
+.venv_broken*/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Local Hugging Face model cache & logs
+huggingface/
+logs/
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Generated test artifacts
+arabic_pdf_test.pdf
+*.pdf.tmp
+.env

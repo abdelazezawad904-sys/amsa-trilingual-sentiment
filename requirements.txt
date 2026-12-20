@@ -1,0 +1,12 @@
+streamlit
+pandas
+plotly
+pillow
+transformers
+torch
+peft
+fastapi
+uvicorn
+python-multipart
+arabic-reshaper
+python-bidi
