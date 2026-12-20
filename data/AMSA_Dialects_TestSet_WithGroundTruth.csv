@@ -1,0 +1,501 @@
+﻿id,text,ground_truth,type
+1,الخدمة باهية متوسطة موش خايبة وموش واو، يعني *normal* وعادية وتقضي القضية.,negative,tunisian
+2,الخدمة هنا ممتازة والناس بجد محترمين والـ delivery جه في وقته بالظبط وسخن ولذيذ تسلم إيديكم.,positive,egyptian
+3,"J'ai testé l'outil et *tle3* vraiment magnifique, il fait le travail très rapidement et sans erreurs..",positive,fr_ar
+4,"Le produit est correct dans l'ensemble, *ya3ni* c'est convenable pour un usage occasionnel..",positive,fr_ar
+5,الخدمة وايد تعبانة والدعم الفني *useless* ما يردون على رسايلنا، حدها تجربة سيئة وتضيق الخلق...,negative,gulf
+6,"The support team was helpful, but *al-mohem* is that the issue is finally resolved after a week.",positive,en_ar
+7,الخدمة هنا ممتازة والناس بجد محترمين والـ delivery جه في وقته بالظبط وسخن ولذيذ تسلم إيديكم..,positive,egyptian
+8,We finally finished the project and the doctors *inbaharo* with our presentation and details!..,positive,en_ar
+9,"C'est nul, l'application plante tout le temps et le support *mabghash* me répondre du tout...",negative,fr_ar
+10,الأبليكاسيون خايبة برشا وكلها *bugs* وما تحبش تخدم على تليفوني، فدّدتني برشا وندمت اللي صبيتها...,negative,tunisian
+11,التطبيق شغال عادي بس الـ UI محتاج شوية تعديلات عشان يبقى مواكب للمنافسين ويسهل الاستخدام.,negative,egyptian
+12,"The support team was helpful, but *al-mohem* is that the issue is finally resolved after a week..",negative,en_ar
+13,الجهاز زين وبسوي الشغل بس تصميمه عادي والبطارية متوسطة يعني *so-so* ومقارب للمنافسين.!,neutral,gulf
+14,الخدمة غزالة بزاف والناس تما ظراف بزاف، السيرفيس زوين بجد وكولشي غزال تبارك الله..,positive,moroccan
+15,الخدمة عيانة بزاف والطلب تعطل وتوصيل *retard*، الصراحة تجربة كحلة وما ننصحش بيه قاع..,negative,moroccan
+16,I bought the new device and *tele3* absolutely amazing for rendering and hard daily usage..,positive,en_ar
+17,السيرفيس مقبول نوعاً ما ولكن يحتاج تطوير بزاف فالـ design والسرعة باش يكون منافس.!,neutral,moroccan
+18,الخدمة هنا ممتازة والناس بجد محترمين والـ delivery جه في وقته بالظبط وسخن ولذيذ تسلم إيديكم...,positive,egyptian
+19,الخدمة وايد تعبانة والدعم الفني *useless* ما يردون على رسايلنا، حدها تجربة سيئة وتضيق الخلق.!,negative,gulf
+20,الخدمة هنا ممتازة والناس بجد محترمين والـ delivery جه في وقته بالظبط وسخن ولذيذ تسلم إيديكم..,positive,egyptian
+21,"The software is extremely slow and crashes constantly, making it impossible to complete my work.",negative,pure_no_switching
+22,الخدمة باهية متوسطة موش خايبة وموش واو، يعني *normal* وعادية وتقضي القضية...,negative,tunisian
+23,الخدمة عادية ومقبولة وتؤدي الغرض الأساسي ولكنها تفتقر إلى أي تميز أو لمسة إبداعية.,neutral,pure_no_switching
+24,The service was absolutely outstanding and the team resolved my issue in less than ten minutes.,positive,pure_no_switching
+25,"The software is extremely slow and crashes constantly, making it impossible to complete my work.",negative,pure_no_switching
+26,"C'est nul, l'application plante tout le temps et le support *mabghash* me répondre du tout.!",negative,fr_ar
+27,التلفون هذا عادي موش خايب برشا وموش طيارة، باهي للاستعمال البسيط واليومي وكاهو..,negative,tunisian
+28,التطبيق عادي ما فيهش شي حاجة *spéciale*، خدام وصافي والخدمات الأساسية موجودة وكافية..,positive,moroccan
+29,"Le produit est correct dans l'ensemble, *ya3ni* c'est convenable pour un usage occasionnel..",positive,fr_ar
+30,We finally finished the project and the doctors *inbaharo* with our presentation and details!..,positive,en_ar
+31,الجهاز زين وبسوي الشغل بس تصميمه عادي والبطارية متوسطة يعني *so-so* ومقارب للمنافسين.!,neutral,gulf
+32,السيرفيس عيان بزاف والسلعة وصلت ناقصة ومكسرة، خسرنا دراهمنا قاع وتجربة صراحة تكره.!,negative,algerian
+33,بصراحة الموقع ده *cool* جداً والـ performance بتاعه سريع أوي، بيخلص الشغل في ثواني ويستاهل 5 نجوم...,positive,egyptian
+34,الخدمة عيانة بزاف والطلب تعطل وتوصيل *retard*، الصراحة تجربة كحلة وما ننصحش بيه قاع.!,negative,moroccan
+35,سيرفيس خايب برشا والطلب تعطل والتوصيل *retard* برشا والدعم ما يجاوبش بالكل، تجربة سيئة.,negative,tunisian
+36,L'application fonctionne correctement mais l'interface graphique mériterait d'être modernisée.,positive,pure_no_switching
+37,"Le service client de cette entreprise est magnifique, *yatikoum el saha* pour cet excellent travail!..",positive,fr_ar
+38,الشحن وايد متأخر والكرتونة وصلت مكسورة تماماً، الصراحة تجربة حدها تعيسة وما أنصح فيه أبداً.,negative,gulf
+39,الخدمة باهية متوسطة موش خايبة وموش واو، يعني *normal* وعادية وتقضي القضية.!,negative,tunisian
+40,التطبيق شغال عادي بس الـ UI محتاج شوية تعديلات عشان يبقى مواكب للمنافسين ويسهل الاستخدام...,negative,egyptian
+41,"The software is extremely slow and crashes constantly, making it impossible to complete my work.",negative,pure_no_switching
+42,We finally finished the project and the doctors *inbaharo* with our presentation and details!..,positive,en_ar
+43,"This app is totally useless, *yaretni* didn't waste my money and time on downloading it.!",negative,en_ar
+44,الخدمة عيانة بزاف والطلب تعطل وتوصيل *retard*، الصراحة تجربة كحلة وما ننصحش بيه قاع.,negative,moroccan
+45,التلفون هذا نورمال ماشي حاجة كبيرة وماشي بطال، يعني يمشي برك للاستعمال البسيط واليومي..,neutral,algerian
+46,الخدمة غزالة بزاف والناس تما ظراف بزاف، السيرفيس زوين بجد وكولشي غزال تبارك الله..,positive,moroccan
+47,L'application fonctionne correctement mais l'interface graphique mériterait d'être modernisée.,positive,pure_no_switching
+48,البلاصة ياسر تحفونة والماكلة بنينة برشا، الـ service كان *rapide* وعجبني الجو برشا الصراحة.,positive,tunisian
+49,التلفون هذا نورمال ماشي حاجة كبيرة وماشي بطال، يعني يمشي برك للاستعمال البسيط واليومي.,neutral,algerian
+50,"The delivery was very slow and the box arrived *maksour* and damaged, extremely disappointed..",negative,en_ar
+51,الأبليكاسيون خايبة برشا وكلها *bugs* وما تحبش تخدم على تليفوني، فدّدتني برشا وندمت اللي صبيتها...,negative,tunisian
+52,الأبليكاسيون باهية برشا وتسهل الـ workflow وتصميمها مزيان برشا ويعطيهم الصحة على المجهود..,positive,tunisian
+53,التلفون هذا نورمال ماشي حاجة كبيرة وماشي بطال، يعني يمشي برك للاستعمال البسيط واليومي..,neutral,algerian
+54,هذا المنتج ممتاز جداً وجودة التصنيع رائعة وأنصح الجميع باقتنائه وتجربته فوراً.,positive,pure_no_switching
+55,Le design est très moderne mais *el-moushkila* c'est la batterie qui se décharge trop vite.!,neutral,fr_ar
+56,الخدمة مقبولة يعني مش واو ومش بطالة، بتأدي الغرض وخلاص للاستخدام العادي البسيط اليومي...,positive,egyptian
+57,التطبيق شغال عادي بس الـ UI محتاج شوية تعديلات عشان يبقى مواكب للمنافسين ويسهل الاستخدام..,negative,egyptian
+58,البلاصة ياسر تحفونة والماكلة بنينة برشا، الـ service كان *rapide* وعجبني الجو برشا الصراحة...,positive,tunisian
+59,الـ produit هذا *magnifique* بزاف، والـ livraison وصلتني *à temps* وتعاملو زوين ومحترم بزاف..,positive,moroccan
+60,الجهاز وايد ممتاز وحيل عجبني وسرعته خيالية بالـ rendering والشغل التقيل، صراحة يستاهل كل فلس..,positive,gulf
+61,الـ produit هذا *magnifique* بزاف، والـ livraison وصلتني *à temps* وتعاملو زوين ومحترم بزاف.,positive,moroccan
+62,الـ produit هذا *magnifique* بزاف، والـ livraison وصلتني *à temps* وتعاملو زوين ومحترم بزاف..,positive,moroccan
+63,"The product quality is average, *ya3ni* nothing special but acceptable for this low price.",neutral,en_ar
+64,سيرفيس خايب برشا والطلب تعطل والتوصيل *retard* برشا والدعم ما يجاوبش بالكل، تجربة سيئة.!,negative,tunisian
+65,الخدمة عادية ومقبولة وتؤدي الغرض الأساسي ولكنها تفتقر إلى أي تميز أو لمسة إبداعية.,neutral,pure_no_switching
+66,الـ application عيانة بزاف ومفيها حتى ميزة جديدة وثقيلة بزاف على التليفون، متصلح لوالو...,negative,algerian
+67,الموقع هذا حيل *user-friendly* والطلب وصلني بسرعة، صراحة شي وايد *perfect* وعجبني.,positive,gulf
+68,الخدمة مقبولة يعني مش واو ومش بطالة، بتأدي الغرض وخلاص للاستخدام العادي البسيط اليومي.,positive,egyptian
+69,الخدمة باهية متوسطة موش خايبة وموش واو، يعني *normal* وعادية وتقضي القضية.,negative,tunisian
+70,الـ application عيانة بزاف ومفيها حتى ميزة جديدة وثقيلة بزاف على التليفون، متصلح لوالو..,negative,algerian
+71,الجهاز وايد ممتاز وحيل عجبني وسرعته خيالية بالـ rendering والشغل التقيل، صراحة يستاهل كل فلس.!,positive,gulf
+72,الـ application عيانة بزاف ومفيها حتى ميزة جديدة وثقيلة بزاف على التليفون، متصلح لوالو...,negative,algerian
+73,J'ai annulé mon abonnement parce que *mabghitch* payer pour un outil aussi lent et plein de bugs..,negative,fr_ar
+74,"Ce restaurant est magnifique, la nourriture est délicieuse et le personnel est très attentionné.",positive,pure_no_switching
+75,السيرفيس مقبول نوعاً ما ولكن يحتاج تطوير بزاف فالـ design والسرعة باش يكون منافس...,neutral,moroccan
+76,بصراحة الموقع ده *cool* جداً والـ performance بتاعه سريع أوي، بيخلص الشغل في ثواني ويستاهل 5 نجوم.!,positive,egyptian
+77,الموقع هذا حيل *user-friendly* والطلب وصلني بسرعة، صراحة شي وايد *perfect* وعجبني...,positive,gulf
+78,J'ai annulé mon abonnement parce que *mabghitch* payer pour un outil aussi lent et plein de bugs.,negative,fr_ar
+79,الشحن وايد متأخر والكرتونة وصلت مكسورة تماماً، الصراحة تجربة حدها تعيسة وما أنصح فيه أبداً..,negative,gulf
+80,J'ai annulé mon abonnement parce que *mabghitch* payer pour un outil aussi lent et plein de bugs.!,negative,fr_ar
+81,Le design est très moderne mais *el-moushkila* c'est la batterie qui se décharge trop vite...,neutral,fr_ar
+82,"J'ai testé l'outil et *tle3* vraiment magnifique, il fait le travail très rapidement et sans erreurs...",positive,fr_ar
+83,الجهاز زين وبسوي الشغل بس تصميمه عادي والبطارية متوسطة يعني *so-so* ومقارب للمنافسين...,neutral,gulf
+84,التلفون هذا نورمال ماشي حاجة كبيرة وماشي بطال، يعني يمشي برك للاستعمال البسيط واليومي.!,neutral,algerian
+85,بصراحة الموقع ده *cool* جداً والـ performance بتاعه سريع أوي، بيخلص الشغل في ثواني ويستاهل 5 نجوم...,positive,egyptian
+86,الدعم الفني سيئ جداً ومحدش بيرد على الشكاوى بتاعتي، تجربة تقرف ومستفزة لأقصى درجة ممكنة..,negative,egyptian
+87,الخدمة هنا ممتازة والناس بجد محترمين والـ delivery جه في وقته بالظبط وسخن ولذيذ تسلم إيديكم.!,positive,egyptian
+88,"This app is totally useless, *yaretni* didn't waste my money and time on downloading it.!",negative,en_ar
+89,الـ update الجديد ده بجد *waste of time* ومحبط جداً، وبيهنج كتير وبيحصل *crash* في وسط الشغل.!,negative,egyptian
+90,السيرفيس عيان بزاف والسلعة وصلت ناقصة ومكسرة، خسرنا دراهمنا قاع وتجربة صراحة تكره.!,negative,algerian
+91,"This app is totally useless, *yaretni* didn't waste my money and time on downloading it...",negative,en_ar
+92,الـ site هذا هايل بزاف والـ design زوين، خدمت بيه وطلع *magnifique* وسريع بزاف يعطيكم الصحة...,positive,algerian
+93,الخدمة عادية ماشي فور بزاف وماشي عيانة، تقضي الصلاح برك ومحتاجة شوية خدمة فالتصميم...,negative,algerian
+94,التلفون هذا نورمال ماشي حاجة كبيرة وماشي بطال، يعني يمشي برك للاستعمال البسيط واليومي.,neutral,algerian
+95,الخدمة عادية مو واو ومو بطالة، يبي لها شوية تعديلات وتحسين بالـ UI عشان تصير ممتازة...,neutral,gulf
+96,J'ai annulé mon abonnement parce que *mabghitch* payer pour un outil aussi lent et plein de bugs...,negative,fr_ar
+97,الخدمة باهية متوسطة موش خايبة وموش واو، يعني *normal* وعادية وتقضي القضية.,negative,tunisian
+98,The product is decent but has some minor issues that need to be addressed in future updates.,positive,pure_no_switching
+99,"Le service client de cette entreprise est magnifique, *yatikoum el saha* pour cet excellent travail!..",positive,fr_ar
+100,الموقع هذا حيل *user-friendly* والطلب وصلني بسرعة، صراحة شي وايد *perfect* وعجبني.!,positive,gulf
+101,الأبليكاسيون باهية برشا وتسهل الـ workflow وتصميمها مزيان برشا ويعطيهم الصحة على المجهود.,positive,tunisian
+102,"Le service client de cette entreprise est magnifique, *yatikoum el saha* pour cet excellent travail!..",positive,fr_ar
+103,الخدمة عادية مو واو ومو بطالة، يبي لها شوية تعديلات وتحسين بالـ UI عشان تصير ممتازة..,neutral,gulf
+104,The product is decent but has some minor issues that need to be addressed in future updates.,positive,pure_no_switching
+105,الخدمة عيانة بزاف والطلب تعطل وتوصيل *retard*، الصراحة تجربة كحلة وما ننصحش بيه قاع..,negative,moroccan
+106,الخدمة غزالة بزاف والناس تما ظراف بزاف، السيرفيس زوين بجد وكولشي غزال تبارك الله..,positive,moroccan
+107,هذا المنتج ممتاز جداً وجودة التصنيع رائعة وأنصح الجميع باقتنائه وتجربته فوراً.,positive,pure_no_switching
+108,Le design est très moderne mais *el-moushkila* c'est la batterie qui se décharge trop vite..,neutral,fr_ar
+109,التلفون هذا عادي موش خايب برشا وموش طيارة، باهي للاستعمال البسيط واليومي وكاهو.,negative,tunisian
+110,The service was absolutely outstanding and the team resolved my issue in less than ten minutes.,positive,pure_no_switching
+111,"J'ai testé l'outil et *tle3* vraiment magnifique, il fait le travail très rapidement et sans erreurs.",positive,fr_ar
+112,الخدمة هنا ممتازة والناس بجد محترمين والـ delivery جه في وقته بالظبط وسخن ولذيذ تسلم إيديكم.!,positive,egyptian
+113,"J'ai testé l'outil et *tle3* vraiment magnifique, il fait le travail très rapidement et sans erreurs..",positive,fr_ar
+114,الخدمة عيانة بزاف والطلب تعطل وتوصيل *retard*، الصراحة تجربة كحلة وما ننصحش بيه قاع..,negative,moroccan
+115,"Le produit est correct dans l'ensemble, *ya3ni* c'est convenable pour un usage occasionnel.!",positive,fr_ar
+116,الشحن وايد متأخر والكرتونة وصلت مكسورة تماماً، الصراحة تجربة حدها تعيسة وما أنصح فيه أبداً.,negative,gulf
+117,الأبليكاسيون خايبة برشا وكلها *bugs* وما تحبش تخدم على تليفوني، فدّدتني برشا وندمت اللي صبيتها...,negative,tunisian
+118,الخدمة مقبولة يعني مش واو ومش بطالة، بتأدي الغرض وخلاص للاستخدام العادي البسيط اليومي.!,positive,egyptian
+119,البلاصة ياسر تحفونة والماكلة بنينة برشا، الـ service كان *rapide* وعجبني الجو برشا الصراحة.!,positive,tunisian
+120,السيرفيس عيان بزاف والسلعة وصلت ناقصة ومكسرة، خسرنا دراهمنا قاع وتجربة صراحة تكره...,negative,algerian
+121,"The support team was helpful, but *al-mohem* is that the issue is finally resolved after a week.",positive,en_ar
+122,الـ produit هذا *magnifique* بزاف، والـ livraison وصلتني *à temps* وتعاملو زوين ومحترم بزاف.!,positive,moroccan
+123,الموقع هذا حيل *user-friendly* والطلب وصلني بسرعة، صراحة شي وايد *perfect* وعجبني.,positive,gulf
+124,التطبيق عادي ما فيهش شي حاجة *spéciale*، خدام وصافي والخدمات الأساسية موجودة وكافية...,positive,moroccan
+125,"Le produit est correct dans l'ensemble, *ya3ni* c'est convenable pour un usage occasionnel.",positive,fr_ar
+126,بصراحة الموقع ده *cool* جداً والـ performance بتاعه سريع أوي، بيخلص الشغل في ثواني ويستاهل 5 نجوم.,positive,egyptian
+127,Le design est très moderne mais *el-moushkila* c'est la batterie qui se décharge trop vite.,neutral,fr_ar
+128,"Ce restaurant est magnifique, la nourriture est délicieuse et le personnel est très attentionné.",positive,pure_no_switching
+129,الدعم الفني سيئ جداً ومحدش بيرد على الشكاوى بتاعتي، تجربة تقرف ومستفزة لأقصى درجة ممكنة...,negative,egyptian
+130,I bought the new device and *tele3* absolutely amazing for rendering and hard daily usage.,positive,en_ar
+131,"Le service client de cette entreprise est magnifique, *yatikoum el saha* pour cet excellent travail!.",positive,fr_ar
+132,الأبليكاسيون خايبة بزاف وفيها بزاف ديال الـ bugs وما كتبغيش تخدم ليا، ضيعت وقتي على والو.!,negative,moroccan
+133,الخدمة غزالة بزاف والناس تما ظراف بزاف، السيرفيس زوين بجد وكولشي غزال تبارك الله.,positive,moroccan
+134,الموقع هذا حيل *user-friendly* والطلب وصلني بسرعة، صراحة شي وايد *perfect* وعجبني.!,positive,gulf
+135,التلفون هذا عادي موش خايب برشا وموش طيارة، باهي للاستعمال البسيط واليومي وكاهو.,negative,tunisian
+136,السيرفيس مقبول نوعاً ما ولكن يحتاج تطوير بزاف فالـ design والسرعة باش يكون منافس..,neutral,moroccan
+137,الخدمة عيانة بزاف والطلب تعطل وتوصيل *retard*، الصراحة تجربة كحلة وما ننصحش بيه قاع.!,negative,moroccan
+138,Le design est très moderne mais *el-moushkila* c'est la batterie qui se décharge trop vite.!,neutral,fr_ar
+139,التجربة كانت سيئة للغاية والتطبيق بطيء جداً ويتوقف عن العمل باستمرار عند رفع الملفات.,negative,pure_no_switching
+140,الخدمة عيانة بزاف والطلب تعطل وتوصيل *retard*، الصراحة تجربة كحلة وما ننصحش بيه قاع...,negative,moroccan
+141,الخدمة مقبولة يعني مش واو ومش بطالة، بتأدي الغرض وخلاص للاستخدام العادي البسيط اليومي.,positive,egyptian
+142,الخدمة هنا ممتازة والناس بجد محترمين والـ delivery جه في وقته بالظبط وسخن ولذيذ تسلم إيديكم.!,positive,egyptian
+143,"J'ai testé l'outil et *tle3* vraiment magnifique, il fait le travail très rapidement et sans erreurs..",positive,fr_ar
+144,"C'est nul, l'application plante tout le temps et le support *mabghash* me répondre du tout.!",negative,fr_ar
+145,التجربة كانت سيئة للغاية والتطبيق بطيء جداً ويتوقف عن العمل باستمرار عند رفع الملفات.,negative,pure_no_switching
+146,التلفون هذا نورمال ماشي حاجة كبيرة وماشي بطال، يعني يمشي برك للاستعمال البسيط واليومي..,neutral,algerian
+147,الدعم الفني سيئ جداً ومحدش بيرد على الشكاوى بتاعتي، تجربة تقرف ومستفزة لأقصى درجة ممكنة...,negative,egyptian
+148,"The delivery was very slow and the box arrived *maksour* and damaged, extremely disappointed.!",negative,en_ar
+149,We finally finished the project and the doctors *inbaharo* with our presentation and details!,positive,en_ar
+150,L'application fonctionne correctement mais l'interface graphique mériterait d'être modernisée.,positive,pure_no_switching
+151,الـ update الجديد ده بجد *waste of time* ومحبط جداً، وبيهنج كتير وبيحصل *crash* في وسط الشغل...,negative,egyptian
+152,التطبيق عادي ما فيهش شي حاجة *spéciale*، خدام وصافي والخدمات الأساسية موجودة وكافية..,positive,moroccan
+153,هذا المنتج ممتاز جداً وجودة التصنيع رائعة وأنصح الجميع باقتنائه وتجربته فوراً.,positive,pure_no_switching
+154,الخدمة غزالة بزاف والناس تما ظراف بزاف، السيرفيس زوين بجد وكولشي غزال تبارك الله...,positive,moroccan
+155,الدعم الفني سيئ جداً ومحدش بيرد على الشكاوى بتاعتي، تجربة تقرف ومستفزة لأقصى درجة ممكنة..,negative,egyptian
+156,"C'est nul, l'application plante tout le temps et le support *mabghash* me répondre du tout.",negative,fr_ar
+157,التلفون هذا نورمال ماشي حاجة كبيرة وماشي بطال، يعني يمشي برك للاستعمال البسيط واليومي...,neutral,algerian
+158,هذا المنتج ممتاز جداً وجودة التصنيع رائعة وأنصح الجميع باقتنائه وتجربته فوراً.,positive,pure_no_switching
+159,الخدمة عادية ماشي فور بزاف وماشي عيانة، تقضي الصلاح برك ومحتاجة شوية خدمة فالتصميم...,negative,algerian
+160,"The delivery was very slow and the box arrived *maksour* and damaged, extremely disappointed...",negative,en_ar
+161,"The software is extremely slow and crashes constantly, making it impossible to complete my work.",negative,pure_no_switching
+162,I bought the new device and *tele3* absolutely amazing for rendering and hard daily usage...,positive,en_ar
+163,الخدمة عيانة بزاف والطلب تعطل وتوصيل *retard*، الصراحة تجربة كحلة وما ننصحش بيه قاع.!,negative,moroccan
+164,"The software is extremely slow and crashes constantly, making it impossible to complete my work.",negative,pure_no_switching
+165,"Ce restaurant est magnifique, la nourriture est délicieuse et le personnel est très attentionné.",positive,pure_no_switching
+166,الخدمة عادية ومقبولة وتؤدي الغرض الأساسي ولكنها تفتقر إلى أي تميز أو لمسة إبداعية.,neutral,pure_no_switching
+167,"This app is totally useless, *yaretni* didn't waste my money and time on downloading it...",negative,en_ar
+168,Le design est très moderne mais *el-moushkila* c'est la batterie qui se décharge trop vite...,neutral,fr_ar
+169,الشحن وايد متأخر والكرتونة وصلت مكسورة تماماً، الصراحة تجربة حدها تعيسة وما أنصح فيه أبداً.!,negative,gulf
+170,الخدمة غزالة بزاف والناس تما ظراف بزاف، السيرفيس زوين بجد وكولشي غزال تبارك الله..,positive,moroccan
+171,التلفون هذا نورمال ماشي حاجة كبيرة وماشي بطال، يعني يمشي برك للاستعمال البسيط واليومي.!,neutral,algerian
+172,الخدمة غزالة بزاف والناس تما ظراف بزاف، السيرفيس زوين بجد وكولشي غزال تبارك الله.,positive,moroccan
+173,"Le service client de cette entreprise est magnifique, *yatikoum el saha* pour cet excellent travail!",positive,fr_ar
+174,سيرفيس خايب برشا والطلب تعطل والتوصيل *retard* برشا والدعم ما يجاوبش بالكل، تجربة سيئة...,negative,tunisian
+175,الـ update الجديد ده بجد *waste of time* ومحبط جداً، وبيهنج كتير وبيحصل *crash* في وسط الشغل..,negative,egyptian
+176,الخدمة غزالة بزاف والناس تما ظراف بزاف، السيرفيس زوين بجد وكولشي غزال تبارك الله.!,positive,moroccan
+177,البلاصة ياسر تحفونة والماكلة بنينة برشا، الـ service كان *rapide* وعجبني الجو برشا الصراحة..,positive,tunisian
+178,الخدمة باهية متوسطة موش خايبة وموش واو، يعني *normal* وعادية وتقضي القضية...,negative,tunisian
+179,The service was absolutely outstanding and the team resolved my issue in less than ten minutes.,positive,pure_no_switching
+180,"Le service client de cette entreprise est magnifique, *yatikoum el saha* pour cet excellent travail!",positive,fr_ar
+181,الموقع هذا حيل *user-friendly* والطلب وصلني بسرعة، صراحة شي وايد *perfect* وعجبني.!,positive,gulf
+182,الـ update الجديد ده بجد *waste of time* ومحبط جداً، وبيهنج كتير وبيحصل *crash* في وسط الشغل...,negative,egyptian
+183,"The support team was helpful, but *al-mohem* is that the issue is finally resolved after a week...",negative,en_ar
+184,الأبليكاسيون باهية برشا وتسهل الـ workflow وتصميمها مزيان برشا ويعطيهم الصحة على المجهود..,positive,tunisian
+185,الأبليكاسيون باهية برشا وتسهل الـ workflow وتصميمها مزيان برشا ويعطيهم الصحة على المجهود..,positive,tunisian
+186,البلاصة ياسر تحفونة والماكلة بنينة برشا، الـ service كان *rapide* وعجبني الجو برشا الصراحة..,positive,tunisian
+187,الخدمة شابة بزاف وتعاملو فور بزاف والسلعة فور وتستاهل كل دورو خلصناه فيها...,positive,algerian
+188,الموقع هذا حيل *user-friendly* والطلب وصلني بسرعة، صراحة شي وايد *perfect* وعجبني..,positive,gulf
+189,سيرفيس خايب برشا والطلب تعطل والتوصيل *retard* برشا والدعم ما يجاوبش بالكل، تجربة سيئة.!,negative,tunisian
+190,التجربة كانت سيئة للغاية والتطبيق بطيء جداً ويتوقف عن العمل باستمرار عند رفع الملفات.,negative,pure_no_switching
+191,الخدمة عادية ومقبولة وتؤدي الغرض الأساسي ولكنها تفتقر إلى أي تميز أو لمسة إبداعية.,neutral,pure_no_switching
+192,الـ update الجديد ده بجد *waste of time* ومحبط جداً، وبيهنج كتير وبيحصل *crash* في وسط الشغل...,negative,egyptian
+193,I bought the new device and *tele3* absolutely amazing for rendering and hard daily usage...,positive,en_ar
+194,السيرفيس مقبول نوعاً ما ولكن يحتاج تطوير بزاف فالـ design والسرعة باش يكون منافس...,neutral,moroccan
+195,"Ce restaurant est magnifique, la nourriture est délicieuse et le personnel est très attentionné.",positive,pure_no_switching
+196,The service was absolutely outstanding and the team resolved my issue in less than ten minutes.,positive,pure_no_switching
+197,الأبليكاسيون باهية برشا وتسهل الـ workflow وتصميمها مزيان برشا ويعطيهم الصحة على المجهود.,positive,tunisian
+198,Le design est très moderne mais *el-moushkila* c'est la batterie qui se décharge trop vite.,neutral,fr_ar
+199,سيرفيس خايب برشا والطلب تعطل والتوصيل *retard* برشا والدعم ما يجاوبش بالكل، تجربة سيئة..,negative,tunisian
+200,Le design est très moderne mais *el-moushkila* c'est la batterie qui se décharge trop vite.,neutral,fr_ar
+201,بصراحة الموقع ده *cool* جداً والـ performance بتاعه سريع أوي، بيخلص الشغل في ثواني ويستاهل 5 نجوم..,positive,egyptian
+202,السيرفيس عيان بزاف والسلعة وصلت ناقصة ومكسرة، خسرنا دراهمنا قاع وتجربة صراحة تكره..,negative,algerian
+203,الخدمة هنا ممتازة والناس بجد محترمين والـ delivery جه في وقته بالظبط وسخن ولذيذ تسلم إيديكم.!,positive,egyptian
+204,L'application fonctionne correctement mais l'interface graphique mériterait d'être modernisée.,positive,pure_no_switching
+205,Le design est très moderne mais *el-moushkila* c'est la batterie qui se décharge trop vite...,neutral,fr_ar
+206,"J'ai testé l'outil et *tle3* vraiment magnifique, il fait le travail très rapidement et sans erreurs..",positive,fr_ar
+207,سيرفيس خايب برشا والطلب تعطل والتوصيل *retard* برشا والدعم ما يجاوبش بالكل، تجربة سيئة.,negative,tunisian
+208,الخدمة عادية ماشي فور بزاف وماشي عيانة، تقضي الصلاح برك ومحتاجة شوية خدمة فالتصميم..,negative,algerian
+209,الـ update الجديد ده بجد *waste of time* ومحبط جداً، وبيهنج كتير وبيحصل *crash* في وسط الشغل.!,negative,egyptian
+210,الأبليكاسيون خايبة برشا وكلها *bugs* وما تحبش تخدم على تليفوني، فدّدتني برشا وندمت اللي صبيتها...,negative,tunisian
+211,الأبليكاسيون خايبة برشا وكلها *bugs* وما تحبش تخدم على تليفوني، فدّدتني برشا وندمت اللي صبيتها..,negative,tunisian
+212,الـ application عيانة بزاف ومفيها حتى ميزة جديدة وثقيلة بزاف على التليفون، متصلح لوالو.,negative,algerian
+213,سيرفيس خايب برشا والطلب تعطل والتوصيل *retard* برشا والدعم ما يجاوبش بالكل، تجربة سيئة...,negative,tunisian
+214,"Ce restaurant est magnifique, la nourriture est délicieuse et le personnel est très attentionné.",positive,pure_no_switching
+215,الـ application عيانة بزاف ومفيها حتى ميزة جديدة وثقيلة بزاف على التليفون، متصلح لوالو...,negative,algerian
+216,"The delivery was very slow and the box arrived *maksour* and damaged, extremely disappointed...",negative,en_ar
+217,الجهاز وايد ممتاز وحيل عجبني وسرعته خيالية بالـ rendering والشغل التقيل، صراحة يستاهل كل فلس...,positive,gulf
+218,الخدمة عادية ماشي فور بزاف وماشي عيانة، تقضي الصلاح برك ومحتاجة شوية خدمة فالتصميم...,negative,algerian
+219,الـ update الجديد ده بجد *waste of time* ومحبط جداً، وبيهنج كتير وبيحصل *crash* في وسط الشغل.!,negative,egyptian
+220,الخدمة عادية مو واو ومو بطالة، يبي لها شوية تعديلات وتحسين بالـ UI عشان تصير ممتازة...,neutral,gulf
+221,"The support team was helpful, but *al-mohem* is that the issue is finally resolved after a week.",positive,en_ar
+222,الأبليكاسيون خايبة بزاف وفيها بزاف ديال الـ bugs وما كتبغيش تخدم ليا، ضيعت وقتي على والو.,negative,moroccan
+223,الـ site هذا هايل بزاف والـ design زوين، خدمت بيه وطلع *magnifique* وسريع بزاف يعطيكم الصحة.!,positive,algerian
+224,"The product quality is average, *ya3ni* nothing special but acceptable for this low price.!",neutral,en_ar
+225,الخدمة عادية ماشي فور بزاف وماشي عيانة، تقضي الصلاح برك ومحتاجة شوية خدمة فالتصميم...,negative,algerian
+226,الأبليكاسيون خايبة برشا وكلها *bugs* وما تحبش تخدم على تليفوني، فدّدتني برشا وندمت اللي صبيتها...,negative,tunisian
+227,"The product quality is average, *ya3ni* nothing special but acceptable for this low price.!",neutral,en_ar
+228,We finally finished the project and the doctors *inbaharo* with our presentation and details!,positive,en_ar
+229,"Ce restaurant est magnifique, la nourriture est délicieuse et le personnel est très attentionné.",positive,pure_no_switching
+230,L'application fonctionne correctement mais l'interface graphique mériterait d'être modernisée.,positive,pure_no_switching
+231,"The delivery was very slow and the box arrived *maksour* and damaged, extremely disappointed..",negative,en_ar
+232,"The support team was helpful, but *al-mohem* is that the issue is finally resolved after a week.!",positive,en_ar
+233,J'ai annulé mon abonnement parce que *mabghitch* payer pour un outil aussi lent et plein de bugs..,negative,fr_ar
+234,هذا المنتج ممتاز جداً وجودة التصنيع رائعة وأنصح الجميع باقتنائه وتجربته فوراً.,positive,pure_no_switching
+235,هذا المنتج ممتاز جداً وجودة التصنيع رائعة وأنصح الجميع باقتنائه وتجربته فوراً.,positive,pure_no_switching
+236,"The product quality is average, *ya3ni* nothing special but acceptable for this low price...",neutral,en_ar
+237,الـ update الجديد ده بجد *waste of time* ومحبط جداً، وبيهنج كتير وبيحصل *crash* في وسط الشغل...,negative,egyptian
+238,الـ site هذا هايل بزاف والـ design زوين، خدمت بيه وطلع *magnifique* وسريع بزاف يعطيكم الصحة..,positive,algerian
+239,L'application fonctionne correctement mais l'interface graphique mériterait d'être modernisée.,positive,pure_no_switching
+240,الخدمة عادية ومقبولة وتؤدي الغرض الأساسي ولكنها تفتقر إلى أي تميز أو لمسة إبداعية.,neutral,pure_no_switching
+241,الخدمة عادية ماشي فور بزاف وماشي عيانة، تقضي الصلاح برك ومحتاجة شوية خدمة فالتصميم.,negative,algerian
+242,الـ application عيانة بزاف ومفيها حتى ميزة جديدة وثقيلة بزاف على التليفون، متصلح لوالو.,negative,algerian
+243,الـ update الجديد ده بجد *waste of time* ومحبط جداً، وبيهنج كتير وبيحصل *crash* في وسط الشغل.,negative,egyptian
+244,الخدمة مقبولة يعني مش واو ومش بطالة، بتأدي الغرض وخلاص للاستخدام العادي البسيط اليومي.,positive,egyptian
+245,الـ application عيانة بزاف ومفيها حتى ميزة جديدة وثقيلة بزاف على التليفون، متصلح لوالو.!,negative,algerian
+246,الخدمة عادية ومقبولة وتؤدي الغرض الأساسي ولكنها تفتقر إلى أي تميز أو لمسة إبداعية.,neutral,pure_no_switching
+247,الجهاز زين وبسوي الشغل بس تصميمه عادي والبطارية متوسطة يعني *so-so* ومقارب للمنافسين...,neutral,gulf
+248,الخدمة شابة بزاف وتعاملو فور بزاف والسلعة فور وتستاهل كل دورو خلصناه فيها..,positive,algerian
+249,الخدمة غزالة بزاف والناس تما ظراف بزاف، السيرفيس زوين بجد وكولشي غزال تبارك الله..,positive,moroccan
+250,سيرفيس خايب برشا والطلب تعطل والتوصيل *retard* برشا والدعم ما يجاوبش بالكل، تجربة سيئة...,negative,tunisian
+251,الجهاز وايد ممتاز وحيل عجبني وسرعته خيالية بالـ rendering والشغل التقيل، صراحة يستاهل كل فلس..,positive,gulf
+252,التلفون هذا عادي موش خايب برشا وموش طيارة، باهي للاستعمال البسيط واليومي وكاهو.!,negative,tunisian
+253,J'ai annulé mon abonnement parce que *mabghitch* payer pour un outil aussi lent et plein de bugs.!,negative,fr_ar
+254,سيرفيس خايب برشا والطلب تعطل والتوصيل *retard* برشا والدعم ما يجاوبش بالكل، تجربة سيئة..,negative,tunisian
+255,الـ update الجديد ده بجد *waste of time* ومحبط جداً، وبيهنج كتير وبيحصل *crash* في وسط الشغل.!,negative,egyptian
+256,الـ produit هذا *magnifique* بزاف، والـ livraison وصلتني *à temps* وتعاملو زوين ومحترم بزاف.,positive,moroccan
+257,الخدمة هنا ممتازة والناس بجد محترمين والـ delivery جه في وقته بالظبط وسخن ولذيذ تسلم إيديكم.!,positive,egyptian
+258,"The product quality is average, *ya3ni* nothing special but acceptable for this low price.!",neutral,en_ar
+259,بصراحة الموقع ده *cool* جداً والـ performance بتاعه سريع أوي، بيخلص الشغل في ثواني ويستاهل 5 نجوم.!,positive,egyptian
+260,الـ application عيانة بزاف ومفيها حتى ميزة جديدة وثقيلة بزاف على التليفون، متصلح لوالو.!,negative,algerian
+261,الخدمة شابة بزاف وتعاملو فور بزاف والسلعة فور وتستاهل كل دورو خلصناه فيها...,positive,algerian
+262,"Le produit est correct dans l'ensemble, *ya3ni* c'est convenable pour un usage occasionnel...",positive,fr_ar
+263,الخدمة وايد تعبانة والدعم الفني *useless* ما يردون على رسايلنا، حدها تجربة سيئة وتضيق الخلق.,negative,gulf
+264,الخدمة عادية ومقبولة وتؤدي الغرض الأساسي ولكنها تفتقر إلى أي تميز أو لمسة إبداعية.,neutral,pure_no_switching
+265,الـ site هذا هايل بزاف والـ design زوين، خدمت بيه وطلع *magnifique* وسريع بزاف يعطيكم الصحة...,positive,algerian
+266,"Le service client de cette entreprise est magnifique, *yatikoum el saha* pour cet excellent travail!..",positive,fr_ar
+267,سيرفيس خايب برشا والطلب تعطل والتوصيل *retard* برشا والدعم ما يجاوبش بالكل، تجربة سيئة..,negative,tunisian
+268,الخدمة عيانة بزاف والطلب تعطل وتوصيل *retard*، الصراحة تجربة كحلة وما ننصحش بيه قاع.!,negative,moroccan
+269,الجهاز وايد ممتاز وحيل عجبني وسرعته خيالية بالـ rendering والشغل التقيل، صراحة يستاهل كل فلس...,positive,gulf
+270,الـ update الجديد ده بجد *waste of time* ومحبط جداً، وبيهنج كتير وبيحصل *crash* في وسط الشغل...,negative,egyptian
+271,السيرفيس مقبول نوعاً ما ولكن يحتاج تطوير بزاف فالـ design والسرعة باش يكون منافس.,neutral,moroccan
+272,الجهاز وايد ممتاز وحيل عجبني وسرعته خيالية بالـ rendering والشغل التقيل، صراحة يستاهل كل فلس.!,positive,gulf
+273,"This app is totally useless, *yaretni* didn't waste my money and time on downloading it..",negative,en_ar
+274,Le design est très moderne mais *el-moushkila* c'est la batterie qui se décharge trop vite..,neutral,fr_ar
+275,التطبيق شغال عادي بس الـ UI محتاج شوية تعديلات عشان يبقى مواكب للمنافسين ويسهل الاستخدام.,negative,egyptian
+276,البلاصة ياسر تحفونة والماكلة بنينة برشا، الـ service كان *rapide* وعجبني الجو برشا الصراحة...,positive,tunisian
+277,الأبليكاسيون باهية برشا وتسهل الـ workflow وتصميمها مزيان برشا ويعطيهم الصحة على المجهود.!,positive,tunisian
+278,السيرفيس مقبول نوعاً ما ولكن يحتاج تطوير بزاف فالـ design والسرعة باش يكون منافس...,neutral,moroccan
+279,"The product quality is average, *ya3ni* nothing special but acceptable for this low price.!",neutral,en_ar
+280,الخدمة عادية ومقبولة وتؤدي الغرض الأساسي ولكنها تفتقر إلى أي تميز أو لمسة إبداعية.,neutral,pure_no_switching
+281,الـ site هذا هايل بزاف والـ design زوين، خدمت بيه وطلع *magnifique* وسريع بزاف يعطيكم الصحة...,positive,algerian
+282,التطبيق شغال عادي بس الـ UI محتاج شوية تعديلات عشان يبقى مواكب للمنافسين ويسهل الاستخدام.!,negative,egyptian
+283,The service was absolutely outstanding and the team resolved my issue in less than ten minutes.,positive,pure_no_switching
+284,"Ce restaurant est magnifique, la nourriture est délicieuse et le personnel est très attentionné.",positive,pure_no_switching
+285,التلفون هذا نورمال ماشي حاجة كبيرة وماشي بطال، يعني يمشي برك للاستعمال البسيط واليومي..,neutral,algerian
+286,الجهاز زين وبسوي الشغل بس تصميمه عادي والبطارية متوسطة يعني *so-so* ومقارب للمنافسين.,neutral,gulf
+287,We finally finished the project and the doctors *inbaharo* with our presentation and details!!,positive,en_ar
+288,الدعم الفني سيئ جداً ومحدش بيرد على الشكاوى بتاعتي، تجربة تقرف ومستفزة لأقصى درجة ممكنة...,negative,egyptian
+289,"J'ai testé l'outil et *tle3* vraiment magnifique, il fait le travail très rapidement et sans erreurs..",positive,fr_ar
+290,الـ update الجديد ده بجد *waste of time* ومحبط جداً، وبيهنج كتير وبيحصل *crash* في وسط الشغل.!,negative,egyptian
+291,التجربة كانت سيئة للغاية والتطبيق بطيء جداً ويتوقف عن العمل باستمرار عند رفع الملفات.,negative,pure_no_switching
+292,السيرفيس مقبول نوعاً ما ولكن يحتاج تطوير بزاف فالـ design والسرعة باش يكون منافس..,neutral,moroccan
+293,الأبليكاسيون خايبة بزاف وفيها بزاف ديال الـ bugs وما كتبغيش تخدم ليا، ضيعت وقتي على والو..,negative,moroccan
+294,الخدمة عادية مو واو ومو بطالة، يبي لها شوية تعديلات وتحسين بالـ UI عشان تصير ممتازة.!,neutral,gulf
+295,الأبليكاسيون خايبة بزاف وفيها بزاف ديال الـ bugs وما كتبغيش تخدم ليا، ضيعت وقتي على والو..,negative,moroccan
+296,هذا المنتج ممتاز جداً وجودة التصنيع رائعة وأنصح الجميع باقتنائه وتجربته فوراً.,positive,pure_no_switching
+297,"Le produit est correct dans l'ensemble, *ya3ni* c'est convenable pour un usage occasionnel.!",positive,fr_ar
+298,الخدمة عيانة بزاف والطلب تعطل وتوصيل *retard*، الصراحة تجربة كحلة وما ننصحش بيه قاع.!,negative,moroccan
+299,الأبليكاسيون خايبة برشا وكلها *bugs* وما تحبش تخدم على تليفوني، فدّدتني برشا وندمت اللي صبيتها.,negative,tunisian
+300,الخدمة غزالة بزاف والناس تما ظراف بزاف، السيرفيس زوين بجد وكولشي غزال تبارك الله.!,positive,moroccan
+301,"Le produit est correct dans l'ensemble, *ya3ni* c'est convenable pour un usage occasionnel.!",positive,fr_ar
+302,السيرفيس عيان بزاف والسلعة وصلت ناقصة ومكسرة، خسرنا دراهمنا قاع وتجربة صراحة تكره...,negative,algerian
+303,The service was absolutely outstanding and the team resolved my issue in less than ten minutes.,positive,pure_no_switching
+304,الخدمة عادية مو واو ومو بطالة، يبي لها شوية تعديلات وتحسين بالـ UI عشان تصير ممتازة.!,neutral,gulf
+305,الشحن وايد متأخر والكرتونة وصلت مكسورة تماماً، الصراحة تجربة حدها تعيسة وما أنصح فيه أبداً...,negative,gulf
+306,الخدمة عيانة بزاف والطلب تعطل وتوصيل *retard*، الصراحة تجربة كحلة وما ننصحش بيه قاع.!,negative,moroccan
+307,"Ce restaurant est magnifique, la nourriture est délicieuse et le personnel est très attentionné.",positive,pure_no_switching
+308,البلاصة ياسر تحفونة والماكلة بنينة برشا، الـ service كان *rapide* وعجبني الجو برشا الصراحة..,positive,tunisian
+309,الخدمة هنا ممتازة والناس بجد محترمين والـ delivery جه في وقته بالظبط وسخن ولذيذ تسلم إيديكم...,positive,egyptian
+310,The service was absolutely outstanding and the team resolved my issue in less than ten minutes.,positive,pure_no_switching
+311,الخدمة عادية مو واو ومو بطالة، يبي لها شوية تعديلات وتحسين بالـ UI عشان تصير ممتازة.,neutral,gulf
+312,L'application fonctionne correctement mais l'interface graphique mériterait d'être modernisée.,positive,pure_no_switching
+313,"Ce restaurant est magnifique, la nourriture est délicieuse et le personnel est très attentionné.",positive,pure_no_switching
+314,الخدمة مقبولة يعني مش واو ومش بطالة، بتأدي الغرض وخلاص للاستخدام العادي البسيط اليومي..,positive,egyptian
+315,I bought the new device and *tele3* absolutely amazing for rendering and hard daily usage.,positive,en_ar
+316,الخدمة عادية مو واو ومو بطالة، يبي لها شوية تعديلات وتحسين بالـ UI عشان تصير ممتازة.!,neutral,gulf
+317,الأبليكاسيون خايبة بزاف وفيها بزاف ديال الـ bugs وما كتبغيش تخدم ليا، ضيعت وقتي على والو...,negative,moroccan
+318,الخدمة وايد تعبانة والدعم الفني *useless* ما يردون على رسايلنا، حدها تجربة سيئة وتضيق الخلق.!,negative,gulf
+319,سيرفيس خايب برشا والطلب تعطل والتوصيل *retard* برشا والدعم ما يجاوبش بالكل، تجربة سيئة..,negative,tunisian
+320,"The software is extremely slow and crashes constantly, making it impossible to complete my work.",negative,pure_no_switching
+321,الأبليكاسيون خايبة بزاف وفيها بزاف ديال الـ bugs وما كتبغيش تخدم ليا، ضيعت وقتي على والو.,negative,moroccan
+322,J'ai annulé mon abonnement parce que *mabghitch* payer pour un outil aussi lent et plein de bugs.!,negative,fr_ar
+323,"The software is extremely slow and crashes constantly, making it impossible to complete my work.",negative,pure_no_switching
+324,الخدمة عادية ماشي فور بزاف وماشي عيانة، تقضي الصلاح برك ومحتاجة شوية خدمة فالتصميم..,negative,algerian
+325,بصراحة الموقع ده *cool* جداً والـ performance بتاعه سريع أوي، بيخلص الشغل في ثواني ويستاهل 5 نجوم.,positive,egyptian
+326,هذا المنتج ممتاز جداً وجودة التصنيع رائعة وأنصح الجميع باقتنائه وتجربته فوراً.,positive,pure_no_switching
+327,We finally finished the project and the doctors *inbaharo* with our presentation and details!.,positive,en_ar
+328,The product is decent but has some minor issues that need to be addressed in future updates.,positive,pure_no_switching
+329,"Le produit est correct dans l'ensemble, *ya3ni* c'est convenable pour un usage occasionnel.",positive,fr_ar
+330,الـ produit هذا *magnifique* بزاف، والـ livraison وصلتني *à temps* وتعاملو زوين ومحترم بزاف...,positive,moroccan
+331,الأبليكاسيون باهية برشا وتسهل الـ workflow وتصميمها مزيان برشا ويعطيهم الصحة على المجهود.,positive,tunisian
+332,الموقع هذا حيل *user-friendly* والطلب وصلني بسرعة، صراحة شي وايد *perfect* وعجبني.!,positive,gulf
+333,الأبليكاسيون باهية برشا وتسهل الـ workflow وتصميمها مزيان برشا ويعطيهم الصحة على المجهود...,positive,tunisian
+334,الخدمة عادية ومقبولة وتؤدي الغرض الأساسي ولكنها تفتقر إلى أي تميز أو لمسة إبداعية.,neutral,pure_no_switching
+335,الـ application عيانة بزاف ومفيها حتى ميزة جديدة وثقيلة بزاف على التليفون، متصلح لوالو..,negative,algerian
+336,الدعم الفني سيئ جداً ومحدش بيرد على الشكاوى بتاعتي، تجربة تقرف ومستفزة لأقصى درجة ممكنة..,negative,egyptian
+337,التلفون هذا عادي موش خايب برشا وموش طيارة، باهي للاستعمال البسيط واليومي وكاهو..,negative,tunisian
+338,هذا المنتج ممتاز جداً وجودة التصنيع رائعة وأنصح الجميع باقتنائه وتجربته فوراً.,positive,pure_no_switching
+339,الخدمة باهية متوسطة موش خايبة وموش واو، يعني *normal* وعادية وتقضي القضية..,negative,tunisian
+340,"C'est nul, l'application plante tout le temps et le support *mabghash* me répondre du tout...",negative,fr_ar
+341,الـ update الجديد ده بجد *waste of time* ومحبط جداً، وبيهنج كتير وبيحصل *crash* في وسط الشغل...,negative,egyptian
+342,السيرفيس مقبول نوعاً ما ولكن يحتاج تطوير بزاف فالـ design والسرعة باش يكون منافس.,neutral,moroccan
+343,"Le service client de cette entreprise est magnifique, *yatikoum el saha* pour cet excellent travail!..",positive,fr_ar
+344,"The support team was helpful, but *al-mohem* is that the issue is finally resolved after a week.!",positive,en_ar
+345,We finally finished the project and the doctors *inbaharo* with our presentation and details!!,positive,en_ar
+346,I bought the new device and *tele3* absolutely amazing for rendering and hard daily usage...,positive,en_ar
+347,الموقع هذا حيل *user-friendly* والطلب وصلني بسرعة، صراحة شي وايد *perfect* وعجبني.!,positive,gulf
+348,الشحن وايد متأخر والكرتونة وصلت مكسورة تماماً، الصراحة تجربة حدها تعيسة وما أنصح فيه أبداً..,negative,gulf
+349,الجهاز وايد ممتاز وحيل عجبني وسرعته خيالية بالـ rendering والشغل التقيل، صراحة يستاهل كل فلس...,positive,gulf
+350,الـ application عيانة بزاف ومفيها حتى ميزة جديدة وثقيلة بزاف على التليفون، متصلح لوالو..,negative,algerian
+351,الخدمة عادية ومقبولة وتؤدي الغرض الأساسي ولكنها تفتقر إلى أي تميز أو لمسة إبداعية.,neutral,pure_no_switching
+352,Le design est très moderne mais *el-moushkila* c'est la batterie qui se décharge trop vite.,neutral,fr_ar
+353,"The support team was helpful, but *al-mohem* is that the issue is finally resolved after a week..",negative,en_ar
+354,الخدمة عيانة بزاف والطلب تعطل وتوصيل *retard*، الصراحة تجربة كحلة وما ننصحش بيه قاع...,negative,moroccan
+355,الخدمة وايد تعبانة والدعم الفني *useless* ما يردون على رسايلنا، حدها تجربة سيئة وتضيق الخلق..,negative,gulf
+356,"Ce restaurant est magnifique, la nourriture est délicieuse et le personnel est très attentionné.",positive,pure_no_switching
+357,"C'est nul, l'application plante tout le temps et le support *mabghash* me répondre du tout...",negative,fr_ar
+358,"This app is totally useless, *yaretni* didn't waste my money and time on downloading it.",negative,en_ar
+359,الموقع هذا حيل *user-friendly* والطلب وصلني بسرعة، صراحة شي وايد *perfect* وعجبني..,positive,gulf
+360,هذا المنتج ممتاز جداً وجودة التصنيع رائعة وأنصح الجميع باقتنائه وتجربته فوراً.,positive,pure_no_switching
+361,الخدمة شابة بزاف وتعاملو فور بزاف والسلعة فور وتستاهل كل دورو خلصناه فيها.,positive,algerian
+362,الخدمة وايد تعبانة والدعم الفني *useless* ما يردون على رسايلنا، حدها تجربة سيئة وتضيق الخلق.!,negative,gulf
+363,الجهاز زين وبسوي الشغل بس تصميمه عادي والبطارية متوسطة يعني *so-so* ومقارب للمنافسين.,neutral,gulf
+364,الأبليكاسيون خايبة بزاف وفيها بزاف ديال الـ bugs وما كتبغيش تخدم ليا، ضيعت وقتي على والو...,negative,moroccan
+365,الـ produit هذا *magnifique* بزاف، والـ livraison وصلتني *à temps* وتعاملو زوين ومحترم بزاف..,positive,moroccan
+366,الخدمة وايد تعبانة والدعم الفني *useless* ما يردون على رسايلنا، حدها تجربة سيئة وتضيق الخلق.!,negative,gulf
+367,"The delivery was very slow and the box arrived *maksour* and damaged, extremely disappointed.",negative,en_ar
+368,الـ produit هذا *magnifique* بزاف، والـ livraison وصلتني *à temps* وتعاملو زوين ومحترم بزاف.!,positive,moroccan
+369,الخدمة باهية متوسطة موش خايبة وموش واو، يعني *normal* وعادية وتقضي القضية.!,negative,tunisian
+370,الأبليكاسيون باهية برشا وتسهل الـ workflow وتصميمها مزيان برشا ويعطيهم الصحة على المجهود...,positive,tunisian
+371,الخدمة باهية متوسطة موش خايبة وموش واو، يعني *normal* وعادية وتقضي القضية.!,negative,tunisian
+372,"The product quality is average, *ya3ni* nothing special but acceptable for this low price.",neutral,en_ar
+373,الخدمة باهية متوسطة موش خايبة وموش واو، يعني *normal* وعادية وتقضي القضية.!,negative,tunisian
+374,التلفون هذا نورمال ماشي حاجة كبيرة وماشي بطال، يعني يمشي برك للاستعمال البسيط واليومي...,neutral,algerian
+375,سيرفيس خايب برشا والطلب تعطل والتوصيل *retard* برشا والدعم ما يجاوبش بالكل، تجربة سيئة.!,negative,tunisian
+376,الخدمة عادية ومقبولة وتؤدي الغرض الأساسي ولكنها تفتقر إلى أي تميز أو لمسة إبداعية.,neutral,pure_no_switching
+377,"The delivery was very slow and the box arrived *maksour* and damaged, extremely disappointed..",negative,en_ar
+378,الخدمة غزالة بزاف والناس تما ظراف بزاف، السيرفيس زوين بجد وكولشي غزال تبارك الله.!,positive,moroccan
+379,Le design est très moderne mais *el-moushkila* c'est la batterie qui se décharge trop vite.,neutral,fr_ar
+380,"Le service client de cette entreprise est magnifique, *yatikoum el saha* pour cet excellent travail!",positive,fr_ar
+381,الـ update الجديد ده بجد *waste of time* ومحبط جداً، وبيهنج كتير وبيحصل *crash* في وسط الشغل.,negative,egyptian
+382,الـ produit هذا *magnifique* بزاف، والـ livraison وصلتني *à temps* وتعاملو زوين ومحترم بزاف.!,positive,moroccan
+383,"J'ai testé l'outil et *tle3* vraiment magnifique, il fait le travail très rapidement et sans erreurs.!",positive,fr_ar
+384,سيرفيس خايب برشا والطلب تعطل والتوصيل *retard* برشا والدعم ما يجاوبش بالكل، تجربة سيئة.,negative,tunisian
+385,التلفون هذا عادي موش خايب برشا وموش طيارة، باهي للاستعمال البسيط واليومي وكاهو.!,negative,tunisian
+386,التلفون هذا نورمال ماشي حاجة كبيرة وماشي بطال، يعني يمشي برك للاستعمال البسيط واليومي..,neutral,algerian
+387,We finally finished the project and the doctors *inbaharo* with our presentation and details!,positive,en_ar
+388,I bought the new device and *tele3* absolutely amazing for rendering and hard daily usage..,positive,en_ar
+389,"The software is extremely slow and crashes constantly, making it impossible to complete my work.",negative,pure_no_switching
+390,الخدمة شابة بزاف وتعاملو فور بزاف والسلعة فور وتستاهل كل دورو خلصناه فيها.,positive,algerian
+391,"This app is totally useless, *yaretni* didn't waste my money and time on downloading it.!",negative,en_ar
+392,الخدمة عيانة بزاف والطلب تعطل وتوصيل *retard*، الصراحة تجربة كحلة وما ننصحش بيه قاع..,negative,moroccan
+393,الخدمة غزالة بزاف والناس تما ظراف بزاف، السيرفيس زوين بجد وكولشي غزال تبارك الله.!,positive,moroccan
+394,الجهاز زين وبسوي الشغل بس تصميمه عادي والبطارية متوسطة يعني *so-so* ومقارب للمنافسين...,neutral,gulf
+395,التجربة كانت سيئة للغاية والتطبيق بطيء جداً ويتوقف عن العمل باستمرار عند رفع الملفات.,negative,pure_no_switching
+396,I bought the new device and *tele3* absolutely amazing for rendering and hard daily usage.,positive,en_ar
+397,"The support team was helpful, but *al-mohem* is that the issue is finally resolved after a week.!",positive,en_ar
+398,الدعم الفني سيئ جداً ومحدش بيرد على الشكاوى بتاعتي، تجربة تقرف ومستفزة لأقصى درجة ممكنة..,negative,egyptian
+399,هذا المنتج ممتاز جداً وجودة التصنيع رائعة وأنصح الجميع باقتنائه وتجربته فوراً.,positive,pure_no_switching
+400,الأبليكاسيون خايبة بزاف وفيها بزاف ديال الـ bugs وما كتبغيش تخدم ليا، ضيعت وقتي على والو.,negative,moroccan
+401,السيرفيس عيان بزاف والسلعة وصلت ناقصة ومكسرة، خسرنا دراهمنا قاع وتجربة صراحة تكره..,negative,algerian
+402,التطبيق شغال عادي بس الـ UI محتاج شوية تعديلات عشان يبقى مواكب للمنافسين ويسهل الاستخدام.,negative,egyptian
+403,الدعم الفني سيئ جداً ومحدش بيرد على الشكاوى بتاعتي، تجربة تقرف ومستفزة لأقصى درجة ممكنة.,negative,egyptian
+404,بصراحة الموقع ده *cool* جداً والـ performance بتاعه سريع أوي، بيخلص الشغل في ثواني ويستاهل 5 نجوم...,positive,egyptian
+405,الجهاز زين وبسوي الشغل بس تصميمه عادي والبطارية متوسطة يعني *so-so* ومقارب للمنافسين...,neutral,gulf
+406,"The support team was helpful, but *al-mohem* is that the issue is finally resolved after a week..",negative,en_ar
+407,الشحن وايد متأخر والكرتونة وصلت مكسورة تماماً، الصراحة تجربة حدها تعيسة وما أنصح فيه أبداً.,negative,gulf
+408,"Le produit est correct dans l'ensemble, *ya3ni* c'est convenable pour un usage occasionnel.!",positive,fr_ar
+409,الشحن وايد متأخر والكرتونة وصلت مكسورة تماماً، الصراحة تجربة حدها تعيسة وما أنصح فيه أبداً.!,negative,gulf
+410,الخدمة عادية ومقبولة وتؤدي الغرض الأساسي ولكنها تفتقر إلى أي تميز أو لمسة إبداعية.,neutral,pure_no_switching
+411,الـ update الجديد ده بجد *waste of time* ومحبط جداً، وبيهنج كتير وبيحصل *crash* في وسط الشغل...,negative,egyptian
+412,التلفون هذا عادي موش خايب برشا وموش طيارة، باهي للاستعمال البسيط واليومي وكاهو...,negative,tunisian
+413,بصراحة الموقع ده *cool* جداً والـ performance بتاعه سريع أوي، بيخلص الشغل في ثواني ويستاهل 5 نجوم.!,positive,egyptian
+414,الخدمة عيانة بزاف والطلب تعطل وتوصيل *retard*، الصراحة تجربة كحلة وما ننصحش بيه قاع.,negative,moroccan
+415,I bought the new device and *tele3* absolutely amazing for rendering and hard daily usage.!,positive,en_ar
+416,"The product quality is average, *ya3ni* nothing special but acceptable for this low price.",neutral,en_ar
+417,الـ produit هذا *magnifique* بزاف، والـ livraison وصلتني *à temps* وتعاملو زوين ومحترم بزاف.,positive,moroccan
+418,التجربة كانت سيئة للغاية والتطبيق بطيء جداً ويتوقف عن العمل باستمرار عند رفع الملفات.,negative,pure_no_switching
+419,الخدمة وايد تعبانة والدعم الفني *useless* ما يردون على رسايلنا، حدها تجربة سيئة وتضيق الخلق.,negative,gulf
+420,الـ application عيانة بزاف ومفيها حتى ميزة جديدة وثقيلة بزاف على التليفون، متصلح لوالو.,negative,algerian
+421,سيرفيس خايب برشا والطلب تعطل والتوصيل *retard* برشا والدعم ما يجاوبش بالكل، تجربة سيئة...,negative,tunisian
+422,J'ai annulé mon abonnement parce que *mabghitch* payer pour un outil aussi lent et plein de bugs...,negative,fr_ar
+423,"The delivery was very slow and the box arrived *maksour* and damaged, extremely disappointed.",negative,en_ar
+424,التلفون هذا نورمال ماشي حاجة كبيرة وماشي بطال، يعني يمشي برك للاستعمال البسيط واليومي...,neutral,algerian
+425,الـ produit هذا *magnifique* بزاف، والـ livraison وصلتني *à temps* وتعاملو زوين ومحترم بزاف..,positive,moroccan
+426,التطبيق شغال عادي بس الـ UI محتاج شوية تعديلات عشان يبقى مواكب للمنافسين ويسهل الاستخدام.,negative,egyptian
+427,الجهاز زين وبسوي الشغل بس تصميمه عادي والبطارية متوسطة يعني *so-so* ومقارب للمنافسين..,neutral,gulf
+428,I bought the new device and *tele3* absolutely amazing for rendering and hard daily usage.!,positive,en_ar
+429,السيرفيس عيان بزاف والسلعة وصلت ناقصة ومكسرة، خسرنا دراهمنا قاع وتجربة صراحة تكره..,negative,algerian
+430,السيرفيس عيان بزاف والسلعة وصلت ناقصة ومكسرة، خسرنا دراهمنا قاع وتجربة صراحة تكره.,negative,algerian
+431,"The support team was helpful, but *al-mohem* is that the issue is finally resolved after a week.",positive,en_ar
+432,"The software is extremely slow and crashes constantly, making it impossible to complete my work.",negative,pure_no_switching
+433,الجهاز زين وبسوي الشغل بس تصميمه عادي والبطارية متوسطة يعني *so-so* ومقارب للمنافسين.,neutral,gulf
+434,الشحن وايد متأخر والكرتونة وصلت مكسورة تماماً، الصراحة تجربة حدها تعيسة وما أنصح فيه أبداً.!,negative,gulf
+435,الـ site هذا هايل بزاف والـ design زوين، خدمت بيه وطلع *magnifique* وسريع بزاف يعطيكم الصحة..,positive,algerian
+436,الأبليكاسيون باهية برشا وتسهل الـ workflow وتصميمها مزيان برشا ويعطيهم الصحة على المجهود.!,positive,tunisian
+437,"The software is extremely slow and crashes constantly, making it impossible to complete my work.",negative,pure_no_switching
+438,الـ application عيانة بزاف ومفيها حتى ميزة جديدة وثقيلة بزاف على التليفون، متصلح لوالو..,negative,algerian
+439,الجهاز وايد ممتاز وحيل عجبني وسرعته خيالية بالـ rendering والشغل التقيل، صراحة يستاهل كل فلس.!,positive,gulf
+440,"Une expérience très décevante, l'accueil était froid et le service était d'une lenteur inacceptable.",negative,pure_no_switching
+441,التلفون هذا نورمال ماشي حاجة كبيرة وماشي بطال، يعني يمشي برك للاستعمال البسيط واليومي...,neutral,algerian
+442,الخدمة شابة بزاف وتعاملو فور بزاف والسلعة فور وتستاهل كل دورو خلصناه فيها.,positive,algerian
+443,الموقع هذا حيل *user-friendly* والطلب وصلني بسرعة، صراحة شي وايد *perfect* وعجبني.,positive,gulf
+444,الخدمة عادية ماشي فور بزاف وماشي عيانة، تقضي الصلاح برك ومحتاجة شوية خدمة فالتصميم..,negative,algerian
+445,الخدمة وايد تعبانة والدعم الفني *useless* ما يردون على رسايلنا، حدها تجربة سيئة وتضيق الخلق...,negative,gulf
+446,الجهاز وايد ممتاز وحيل عجبني وسرعته خيالية بالـ rendering والشغل التقيل، صراحة يستاهل كل فلس..,positive,gulf
+447,هذا المنتج ممتاز جداً وجودة التصنيع رائعة وأنصح الجميع باقتنائه وتجربته فوراً.,positive,pure_no_switching
+448,I bought the new device and *tele3* absolutely amazing for rendering and hard daily usage.!,positive,en_ar
+449,الجهاز زين وبسوي الشغل بس تصميمه عادي والبطارية متوسطة يعني *so-so* ومقارب للمنافسين.!,neutral,gulf
+450,الـ update الجديد ده بجد *waste of time* ومحبط جداً، وبيهنج كتير وبيحصل *crash* في وسط الشغل.!,negative,egyptian
+451,هذا المنتج ممتاز جداً وجودة التصنيع رائعة وأنصح الجميع باقتنائه وتجربته فوراً.,positive,pure_no_switching
+452,"J'ai testé l'outil et *tle3* vraiment magnifique, il fait le travail très rapidement et sans erreurs...",positive,fr_ar
+453,Le design est très moderne mais *el-moushkila* c'est la batterie qui se décharge trop vite..,neutral,fr_ar
+454,هذا المنتج ممتاز جداً وجودة التصنيع رائعة وأنصح الجميع باقتنائه وتجربته فوراً.,positive,pure_no_switching
+455,التلفون هذا نورمال ماشي حاجة كبيرة وماشي بطال، يعني يمشي برك للاستعمال البسيط واليومي..,neutral,algerian
+456,التطبيق عادي ما فيهش شي حاجة *spéciale*، خدام وصافي والخدمات الأساسية موجودة وكافية..,positive,moroccan
+457,التجربة كانت سيئة للغاية والتطبيق بطيء جداً ويتوقف عن العمل باستمرار عند رفع الملفات.,negative,pure_no_switching
+458,الأبليكاسيون خايبة بزاف وفيها بزاف ديال الـ bugs وما كتبغيش تخدم ليا، ضيعت وقتي على والو.!,negative,moroccan
+459,الخدمة عادية مو واو ومو بطالة، يبي لها شوية تعديلات وتحسين بالـ UI عشان تصير ممتازة...,neutral,gulf
+460,The product is decent but has some minor issues that need to be addressed in future updates.,positive,pure_no_switching
+461,التلفون هذا نورمال ماشي حاجة كبيرة وماشي بطال، يعني يمشي برك للاستعمال البسيط واليومي...,neutral,algerian
+462,We finally finished the project and the doctors *inbaharo* with our presentation and details!..,positive,en_ar
+463,الخدمة عيانة بزاف والطلب تعطل وتوصيل *retard*، الصراحة تجربة كحلة وما ننصحش بيه قاع...,negative,moroccan
+464,الأبليكاسيون خايبة بزاف وفيها بزاف ديال الـ bugs وما كتبغيش تخدم ليا، ضيعت وقتي على والو.,negative,moroccan
+465,البلاصة ياسر تحفونة والماكلة بنينة برشا، الـ service كان *rapide* وعجبني الجو برشا الصراحة...,positive,tunisian
+466,التجربة كانت سيئة للغاية والتطبيق بطيء جداً ويتوقف عن العمل باستمرار عند رفع الملفات.,negative,pure_no_switching
+467,L'application fonctionne correctement mais l'interface graphique mériterait d'être modernisée.,positive,pure_no_switching
+468,الخدمة شابة بزاف وتعاملو فور بزاف والسلعة فور وتستاهل كل دورو خلصناه فيها.,positive,algerian
+469,الـ site هذا هايل بزاف والـ design زوين، خدمت بيه وطلع *magnifique* وسريع بزاف يعطيكم الصحة...,positive,algerian
+470,الجهاز وايد ممتاز وحيل عجبني وسرعته خيالية بالـ rendering والشغل التقيل، صراحة يستاهل كل فلس..,positive,gulf
+471,"Le produit est correct dans l'ensemble, *ya3ni* c'est convenable pour un usage occasionnel.",positive,fr_ar
+472,الأبليكاسيون باهية برشا وتسهل الـ workflow وتصميمها مزيان برشا ويعطيهم الصحة على المجهود.,positive,tunisian
+473,الـ site هذا هايل بزاف والـ design زوين، خدمت بيه وطلع *magnifique* وسريع بزاف يعطيكم الصحة.!,positive,algerian
+474,التطبيق شغال عادي بس الـ UI محتاج شوية تعديلات عشان يبقى مواكب للمنافسين ويسهل الاستخدام.!,negative,egyptian
+475,التجربة كانت سيئة للغاية والتطبيق بطيء جداً ويتوقف عن العمل باستمرار عند رفع الملفات.,negative,pure_no_switching
+476,التطبيق شغال عادي بس الـ UI محتاج شوية تعديلات عشان يبقى مواكب للمنافسين ويسهل الاستخدام.!,negative,egyptian
+477,J'ai annulé mon abonnement parce que *mabghitch* payer pour un outil aussi lent et plein de bugs...,negative,fr_ar
+478,"Le service client de cette entreprise est magnifique, *yatikoum el saha* pour cet excellent travail!",positive,fr_ar
+479,بصراحة الموقع ده *cool* جداً والـ performance بتاعه سريع أوي، بيخلص الشغل في ثواني ويستاهل 5 نجوم.!,positive,egyptian
+480,البلاصة ياسر تحفونة والماكلة بنينة برشا، الـ service كان *rapide* وعجبني الجو برشا الصراحة...,positive,tunisian
+481,"Une expérience très décevante, l'accueil était froid et le service était d'une lenteur inacceptable.",negative,pure_no_switching
+482,"Le produit est correct dans l'ensemble, *ya3ni* c'est convenable pour un usage occasionnel..",positive,fr_ar
+483,"J'ai testé l'outil et *tle3* vraiment magnifique, il fait le travail très rapidement et sans erreurs.",positive,fr_ar
+484,"This app is totally useless, *yaretni* didn't waste my money and time on downloading it...",negative,en_ar
+485,Le design est très moderne mais *el-moushkila* c'est la batterie qui se décharge trop vite...,neutral,fr_ar
+486,We finally finished the project and the doctors *inbaharo* with our presentation and details!!,positive,en_ar
+487,الـ application عيانة بزاف ومفيها حتى ميزة جديدة وثقيلة بزاف على التليفون، متصلح لوالو...,negative,algerian
+488,We finally finished the project and the doctors *inbaharo* with our presentation and details!,positive,en_ar
+489,الخدمة عادية ماشي فور بزاف وماشي عيانة، تقضي الصلاح برك ومحتاجة شوية خدمة فالتصميم.,negative,algerian
+490,التجربة كانت سيئة للغاية والتطبيق بطيء جداً ويتوقف عن العمل باستمرار عند رفع الملفات.,negative,pure_no_switching
+491,الخدمة وايد تعبانة والدعم الفني *useless* ما يردون على رسايلنا، حدها تجربة سيئة وتضيق الخلق.,negative,gulf
+492,الخدمة هنا ممتازة والناس بجد محترمين والـ delivery جه في وقته بالظبط وسخن ولذيذ تسلم إيديكم...,positive,egyptian
+493,الموقع هذا حيل *user-friendly* والطلب وصلني بسرعة، صراحة شي وايد *perfect* وعجبني.!,positive,gulf
+494,L'application fonctionne correctement mais l'interface graphique mériterait d'être modernisée.,positive,pure_no_switching
+495,التلفون هذا عادي موش خايب برشا وموش طيارة، باهي للاستعمال البسيط واليومي وكاهو..,negative,tunisian
+496,التلفون هذا عادي موش خايب برشا وموش طيارة، باهي للاستعمال البسيط واليومي وكاهو...,negative,tunisian
+497,"The delivery was very slow and the box arrived *maksour* and damaged, extremely disappointed.!",negative,en_ar
+498,"The delivery was very slow and the box arrived *maksour* and damaged, extremely disappointed...",negative,en_ar
+499,The product is decent but has some minor issues that need to be addressed in future updates.,positive,pure_no_switching
+500,The service was absolutely outstanding and the team resolved my issue in less than ten minutes.,positive,pure_no_switching
